@@ -4,18 +4,18 @@
 
 This repository contains the legacy infrastructure configuration for Antiginx. It is based on Docker Compose and is preserved here for archival and reference purposes.
 
-[![License](https://img.shields.io/github/license/Kogut01/dotfiles?style=flat-square&color=A3BE8C)](../LICENSE)
-[![Docker Compose](https://img.shields.io/badge/Docker_Compose-313638?style=flat-square&logo=docker&logoColor=white)](docker-compose.yml)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-A3BE8C?style=flat-square)](../LICENSE)
 
 </div>
 
 <br>
 
-<div align="center">
-
 ### 🌍 Old Infra 🌍
 
 Below is the directory structure of the legacy Antiginx infrastructure. The environment is composed of modular, decoupled services, including the core application stack (Frontend, Backend, and Engine), essential data services (PostgreSQL and RabbitMQ), and a test target application (OWASP Juice Shop). Each component is managed by its own `docker-compose.yml` file and communicates over a shared Docker network.
+
+<br>
 
 ```text
 .
@@ -40,8 +40,6 @@ Below is the directory structure of the legacy Antiginx infrastructure. The envi
 ```
 
 <br>
-
-</div>
 
 ---
 
