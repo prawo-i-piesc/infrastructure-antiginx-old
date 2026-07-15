@@ -1,10 +1,11 @@
 <div align="center">
 
-# `Template Repository`
+# `Old Antiginx Infrastructure`
 
-Templatka repozytorium dla projektów, które mają być publicznie dostępne. Zawiera podstawowe pliki, które mogą być przydatne podczas tworzenia nowych projektów.
+This repository contains the legacy infrastructure configuration for Antiginx. It is based on Docker Compose and is preserved here for archival and reference purposes.
 
 [![License](https://img.shields.io/github/license/Kogut01/dotfiles?style=flat-square&color=A3BE8C)](../LICENSE)
+[![Docker Compose](https://img.shields.io/badge/Docker_Compose-313638?style=flat-square&logo=docker&logoColor=white)](docker-compose.yml)
 
 </div>
 
@@ -12,81 +13,44 @@ Templatka repozytorium dla projektów, które mają być publicznie dostępne. Z
 
 <div align="center">
 
-### ⚙️ Ustawienia repozytorium ⚙️
+### 🌍 Old Infra 🌍
+
+Below is the directory structure of the legacy Antiginx infrastructure. The environment is composed of modular, decoupled services, including the core application stack (Frontend, Backend, and Engine), essential data services (PostgreSQL and RabbitMQ), and a test target application (OWASP Juice Shop). Each component is managed by its own `docker-compose.yml` file and communicates over a shared Docker network.
+
+```text
+.
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── antiginx/
+│   ├── backend/
+│   │   └── docker-compose.yml
+│   ├── engine/
+│   │   └── docker-compose.yml
+│   └── frontend/
+│       └── docker-compose.yml
+├── data/
+│   ├── postgres/
+│   │   └── docker-compose.yml
+│   └── rabbitmq/
+│       └── docker-compose.yml
+└── test-app/
+    └── juice-shop/
+        └── docker-compose.yml
+```
 
 <br>
 
 </div>
-
-### General -> Pull request
-
-```
-❌ Allow merge commits
-
-✅ Allow squash merging:
-   
-      Default commit message -> Pull request title
-
-❌ Allow rebase merging:
-```
-
-<br>
-
-### Branches -> Add classic branch protection rule
-
-```
-⚙️ Branch name pattern: main
-
-⚙️ Protect matching branches:
-
-      ✅ Require status checks to pass before merging
-
-      ✅ Require conversation resolution before merging
-```
-
-<br>
-
-### Rules
-
-```
-⚙️ Ruleset Name: Default Ruleset
-
-⚙️ Enforcement status: 
-
-      ✅ Active
-
-⚙️ Target branches:
-
-      ✅ Add target -> Include default branch
-
-⚙️ Branch rules:
-
-      ✅ Automatically request Copilot code review
-```
-
-<br>
-
-### Actions
-
-```
-⚙️ Workflow permissions:
-
-      ✅ Read and write permissions
-
-✅ Allow GitHub Actions to create and approve pull requests
-
-```
-
-<br>
 
 ---
 
 <div align="center">
 
-### 📜 Licencja 📜
+### 📜 Licence 📜
 
-Projekt jest udostępniany na licencji [MIT](../LICENSE).
+The project is available under license [MIT](../LICENSE).
 
-Copyright © 2026 [Kogut01](https://github.com/Kogut01)
+Copyright © 2026 [Prawo i Pięść](https://github.com/prawo-i-piesc)
 
 </div>
